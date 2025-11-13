@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="content">
+        <h4>WELC0ME TO REALESTATE WHERE YOUR HOME FINDS YOU</h4>
+
+    </div>
+    
+    <div class="body">
+        <div class="form-box login">
+<h2>LOGIN</h2>
+<form>
+    <div class="inputbox">
+        <span class="icon"></span>
+        <input type="text" name="email"/>
+        <h4>Email</h4>
+    </div>
+    <div class="inputbox">
+        <span class="icon"></span>
+        <input type="password" name="password"/>
+        <h4>Password</h4>
+    </div>
+    <div class="account-first ">
+      <h4> <input type="checkbox" value="password"/>remember me</h4>
+    <a href="/" id="forgot-password">forgot password?</a>
+    </div>
+    <button type="submit" class="dologin">login</button>
+  <div class="account">
+    <h4>dont have an account?
+    <a href="regester.html" id="regester">regester</a></h4>
+  </div>
+</form>
+        </div>
+    </div>
+    <script>
+        document.querySelector(".dologin").addEventListener("click",function(event){
+        event.preventDefault();
+        window.location.href="home.html";
+    });
+    </script>
+    </body>
+</html>

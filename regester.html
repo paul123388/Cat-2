@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="registerbody">
+        <div class="registercontainer">
+            <h2>Create an account</h2>
+            <form id="registerform">
+                <br><label>Username</label><br>
+                <input type="text" id="Username"requried><br><br>
+                <label>Password</label><br>
+                <input type="password" id="password"requried><br><br>
+                <button type="submit">regester</button>
+            </form>
+            <p>already have an account?<a href="index.html">login here</a></p>
+        </div>
+        <script>
+            document.getElementById("registerform").addEventListener("submit",function(event)
+            {event.preventDefault();
+                let user=document.getElementById("username").value;
+                let pass=document.getElementById("password").value;
+                let newUser={
+                    username:user,
+                    password:pass
+                };
+                localStorage.setItem("registeredUser",JSON.stringify(newUser));
+                alert("Account created successfuly");
+                windows.location.href="index.htm";
+            });
+        </script>
+    </div>
+</body>
+</html>
